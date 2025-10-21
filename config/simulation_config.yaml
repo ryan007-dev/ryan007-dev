@@ -1,0 +1,38 @@
+# Simulation Configuration
+
+simulation:
+  # Default settings for simulations
+  default_language: "english"
+  supported_languages:
+    - "english"
+    - "afrikaans"
+
+  # Validation settings
+  validation:
+    strict_mode: true  # Strict constitutional compliance
+    allow_section_36_limitations: true  # Allow rights limitations under Section 36
+    require_legal_basis: true  # Require legal basis for all actions
+    require_justification_for_limitations: true  # Require justification for limiting rights
+
+  # Reporting
+  reporting:
+    include_afrikaans: true  # Include Afrikaans translations
+    include_audit_trail: true  # Include full audit trail
+    include_recommendations: true  # Include recommendations for invalid actions
+
+# Entity defaults
+entities:
+  person:
+    default_nationality: "South African"
+    default_has_rights: true
+    adult_age: 18
+
+  government_body:
+    require_constitutional_mandate: true
+    require_accountability: true
+
+# Logging and debugging
+logging:
+  level: "INFO"
+  include_timestamps: true
+  log_all_validations: true

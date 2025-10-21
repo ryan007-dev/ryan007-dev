@@ -1,0 +1,140 @@
+# Constitutional Rules Configuration
+# Based on Constitution of the Republic of South Africa, 1996
+
+bill_of_rights:
+  # Chapter 2: Bill of Rights
+
+  equality:
+    section: 9
+    title: "Equality / Gelykheid"
+    absolute: true
+    can_be_limited: false
+    prohibited_discrimination_grounds:
+      - race
+      - gender
+      - sex
+      - pregnancy
+      - marital_status
+      - ethnic_origin
+      - colour
+      - sexual_orientation
+      - age
+      - disability
+      - religion
+      - conscience
+      - belief
+      - culture
+      - language
+      - birth
+
+  human_dignity:
+    section: 10
+    title: "Human Dignity / Menswaardigheid"
+    absolute: true
+    can_be_limited: false
+    description: "Everyone has inherent dignity and the right to have their dignity respected and protected"
+
+  life:
+    section: 11
+    title: "Life / Lewe"
+    absolute: true
+    can_be_limited: false
+    description: "Everyone has the right to life"
+
+  freedom_security:
+    section: 12
+    title: "Freedom and security of the person"
+    absolute: false
+    can_be_limited: true
+    includes:
+      - "Right not to be deprived of freedom arbitrarily"
+      - "Right to bodily and psychological integrity"
+      - "Right to security and control over body"
+
+  privacy:
+    section: 14
+    title: "Privacy / Privaatheid"
+    absolute: false
+    can_be_limited: true
+    protected_areas:
+      - "Person or home"
+      - "Property"
+      - "Possessions"
+      - "Communications"
+
+  freedom_religion:
+    section: 15
+    title: "Freedom of religion, belief and opinion"
+    absolute: false
+    can_be_limited: true
+
+  freedom_expression:
+    section: 16
+    title: "Freedom of Expression / Vryheid van Uitdrukking"
+    absolute: false
+    can_be_limited: true
+    includes:
+      - "Freedom of the press and other media"
+      - "Freedom to receive or impart information or ideas"
+      - "Freedom of artistic creativity"
+      - "Academic freedom and freedom of scientific research"
+    excludes:
+      - "Propaganda for war"
+      - "Incitement of imminent violence"
+      - "Advocacy of hatred based on race, ethnicity, gender or religion"
+
+  freedom_association:
+    section: 18
+    title: "Freedom of Association / Vryheid van Assosiasie"
+    absolute: false
+    can_be_limited: true
+
+  freedom_trade:
+    section: 22
+    title: "Freedom of trade, occupation and profession"
+    absolute: false
+    can_be_limited: true
+
+# Section 36: Limitation of Rights
+limitation_clause:
+  section: 36
+  title: "Limitation of rights"
+  requirements:
+    - "In terms of law of general application"
+    - "Reasonable and justifiable in an open and democratic society"
+    - "Based on human dignity, equality and freedom"
+
+  factors_to_consider:
+    - "Nature of the right"
+    - "Importance of the purpose of the limitation"
+    - "Nature and extent of the limitation"
+    - "Relation between limitation and its purpose"
+    - "Less restrictive means to achieve the purpose"
+
+# Constitutional Principles
+constitutional_principles:
+  supremacy_of_constitution:
+    description: "Constitution is supreme law of the Republic"
+    reference: "Section 2"
+
+  rule_of_law:
+    principles:
+      - "Legality"
+      - "Legal certainty"
+      - "Non-retroactivity"
+      - "Independence of judiciary"
+
+  ubuntu:
+    description: "Humaneness, social justice, fairness"
+    principles:
+      - "Collectiveness"
+      - "Reciprocity"
+      - "Dignity"
+      - "Harmony"
+      - "Humanity"
+
+  separation_of_powers:
+    branches:
+      - "Legislature"
+      - "Executive"
+      - "Judiciary"
