@@ -183,7 +183,7 @@ def main():
 
         print(f"\nReasoning: {validation.reasoning}")
 
-        if validation.affects_rights:
+        if validation.violates_rights or validation.complies_with_rights:
             print(f"\nRights Analysis:")
             if validation.violates_rights:
                 print(f"  Violates: {', '.join([r.value for r in validation.violates_rights])}")
